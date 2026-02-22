@@ -26,6 +26,25 @@
             </form>
         </div>
 
+        <div class="mb-4 p-4 bg-light rounded-3 border-start border-4 border-dark">
+            <div class="container-fluid py-2">
+                <h2 class="display-6 fw-bold mb-3">🧠 Building the Future of Fair Media</h2>
+                <p class="fs-5 text-secondary">
+                    In an age of information overload, understanding media bias is no longer optional—it's essential. 
+                    This platform combines the power of <span class="fw-semibold text-dark">Google Gemini AI</span> with 
+                    <span class="fw-semibold text-dark">human verification</span> to create a robust dataset of Indian news bias. 
+                    Each headline is analyzed for framing, tone, and loaded language, then reviewed by human eyes to establish 
+                    ground truth. The result? A high-quality training dataset ready to fine-tune <span class="fw-semibold text-dark">MiniBERT</span> 
+                    models for automated bias detection in Indian media.
+                </p>
+                <div class="d-flex gap-3 mt-3">
+                    <span class="badge bg-dark px-3 py-2">📰 4 Major News Sources</span>
+                    <span class="badge bg-dark px-3 py-2">🤖 AI-Powered Analysis</span>
+                    <span class="badge bg-dark px-3 py-2">✅ Human Verified</span>
+                </div>
+            </div>
+        </div>
+
         <div class="table-responsive">
             <table class="table table-hover align-middle">
                 <thead class="table-dark">
@@ -79,7 +98,6 @@
             const tag = document.getElementById(`tag-${id}`).value;
             const exp = document.getElementById(`exp-${id}`).value;
             
-            // We will need to create this /update route in app.py
             fetch('/update', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
