@@ -1,0 +1,9 @@
+pandas
+flask
+requests
+beautifulsoup4
+feedparser
+google-genai
+supabase
+python-dotenv
+gunicorn
